@@ -2,13 +2,22 @@ import { StyleSheet } from 'react-native';
 
 import EditScreenInfo from '@/components/EditScreenInfo';
 import { Text, View } from '@/components/Themed';
+import { Link } from 'expo-router'; // Componente de Navegação
 
 export default function TabOneScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Tab One</Text>
-      <View style={styles.separator} lightColor="#eee" darkColor="rgba(255,255,255,0.1)" />
       <EditScreenInfo path="app/(tabs)/index.tsx" />
+      
+      {/* Navegação Declarativa:
+         O componente Link funciona como um <a> da web, mas no mobile 
+         ele dispara um comando de 'Push' para a rota especificada no href.
+         Note o '/', ele aponta para a raiz da pasta app/.
+      */}
+      <Link href="/detalhes" style={styles.linkButton}>
+        <Text style={styles.linkText}>Ver Detalhes do Dia</Text>
+      </Link>
     </View>
   );
 }
@@ -23,9 +32,14 @@ const styles = StyleSheet.create({
     fontSize: 20,
     fontWeight: 'bold',
   },
-  separator: {
-    marginVertical: 30,
-    height: 1,
-    width: '80%',
+  linkButton: {
+    marginTop: 20,
+    padding: 15,
+    backgroundColor: '#2f95dc',
+    borderRadius: 8,
+  },
+  linkText: {
+    color: '#fff',
+    fontWeight: 'bold',
   },
 });
