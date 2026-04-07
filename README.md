@@ -1,4 +1,4 @@
-# 🧪 React Native Lab
+# 🧪 React Native - Supabase Auth
 
 Bem-vindo ao meu laboratório de estudos em React Native. Como um desenvolvedor focado no ecossistema nativo da Apple (Swift / SwiftUI), criei este repositório para documentar minha jornada de transição e adaptação ao desenvolvimento híbrido, mapeando paralelos arquitetônicos entre o mundo iOS nativo e o ecossistema React.
 
